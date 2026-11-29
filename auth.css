@@ -1,0 +1,140 @@
+/* ==========================================================================
+   STOCKROOM — Karsa Digital Style Auth Screen
+   ========================================================================== */
+
+.auth-screen[hidden], .app-shell[hidden] {
+  display: none !important;
+}
+
+.auth-screen {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 32px 20px;
+  background-color: var(--studio-canvas, #f1f3fa);
+  background-image: 
+    radial-gradient(at 15% 15%, rgba(30, 80, 255, 0.08) 0px, transparent 55%),
+    radial-gradient(at 85% 85%, rgba(18, 22, 32, 0.04) 0px, transparent 55%);
+}
+
+.auth-card {
+  width: min(100%, 460px);
+  padding: 44px 38px;
+  background: #ffffff;
+  border: 1px solid var(--studio-rule, #e2e6f0);
+  border-radius: 18px;
+  box-shadow: 0 16px 40px -10px rgba(18, 22, 32, 0.08);
+}
+
+.auth-brand {
+  padding: 0 0 24px;
+  justify-content: center;
+  border-bottom: 1px solid var(--studio-rule, #e2e6f0);
+  margin-bottom: 24px;
+}
+
+.auth-brand .brand-mark {
+  width: 42px;
+  height: 42px;
+  font-size: 22px;
+  border-radius: 10px;
+}
+
+.auth-brand .brand-name {
+  font-size: 24px;
+}
+
+.auth-card h1 {
+  margin: 0;
+  font-family: var(--font-display, "Space Grotesk", sans-serif);
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  color: var(--studio-night, #121620);
+  text-align: center;
+}
+
+.auth-card .eyebrow {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.auth-description {
+  margin: 8px 0 24px;
+  color: var(--studio-muted, #64748b);
+  font-size: 13.5px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.auth-form {
+  display: grid;
+  gap: 12px;
+}
+
+.auth-form[hidden] {
+  display: none;
+}
+
+.auth-form label {
+  margin-top: 4px;
+  color: var(--studio-night, #121620);
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+.auth-submit {
+  width: 100%;
+  margin-top: 14px;
+  height: 44px;
+  font-size: 13.5px;
+  justify-content: center;
+}
+
+.auth-switch {
+  display: block;
+  margin: 22px auto 0;
+  padding: 6px;
+  border: 0;
+  background: transparent;
+  color: var(--studio-blue, #1e50ff);
+  font-size: 13px;
+  font-weight: 700;
+  font-family: var(--font-display, "Space Grotesk", sans-serif);
+  transition: opacity 0.15s ease;
+}
+
+.auth-switch:hover {
+  opacity: 0.8;
+  text-decoration: underline;
+}
+
+.auth-message {
+  margin: 0 0 18px;
+  padding: 12px 16px;
+  border: 1px solid var(--red-border, #fecaca);
+  border-radius: 8px;
+  background: var(--red-bg, #fef2f2);
+  color: var(--red-text, #b91c1c);
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+
+.auth-message[hidden] {
+  display: none;
+}
+
+#profile-modal .modal-actions {
+  justify-content: flex-start;
+  margin-top: 20px;
+}
+
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 30px 22px;
+    border-radius: 14px;
+  }
+  .auth-card h1 {
+    font-size: 24px;
+  }
+}
